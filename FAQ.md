@@ -29,3 +29,6 @@ Optional. An **MCP server** lets Claude operate the program, and with **Ollama**
 
 ## How do I report a bug or a security problem?
 Bugs and wishes as an [Issue](https://github.com/Trofline/BibleStudy/issues). **Please do not report security problems publicly**; use the *Security* tab of the repository (*Report a vulnerability*), see [SECURITY.md](https://github.com/Trofline/BibleStudy/blob/main/SECURITY.md).
+
+## What instruction does the AI get by default?
+The AI window starts with a short instruction that has a clear stance: the Bible alone is the measure (Sola and Tota Scriptura), Scripture explains Scripture, no quoting Bible text from memory, no teaching authority of its own, and several readings shown with pros and cons where the text allows them. It is only a starting point. Under *Settings → AI and MCP* you can edit it, clear it, restore it, or switch to **Neutral** (no stance).
