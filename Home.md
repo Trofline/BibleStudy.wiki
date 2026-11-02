@@ -1,28 +1,28 @@
 # BibleStudy
 
-Freie, quelloffene Bibelstudien-Software für **Windows, Linux und macOS**. Lesen, Übersetzungen vergleichen, suchen, den Grundtext (Griechisch und Hebräisch) untersuchen, eigene Notizen und Dokumente verknüpfen, Predigten vorbereiten. Das Programm arbeitet **offline** und braucht **kein Konto**.
+Free, open-source Bible study software for **Windows, Linux and macOS**. Read, compare translations, search, study the original text (Greek and Hebrew), link your own notes and documents, prepare sermons. The program works **offline** and needs **no account**.
 
-**Leitgedanke: Scripture alone.** Der Bibeltext steht an erster Stelle. Kommentare (Menschenwerk) bleiben ausgeblendet, bis du sie einschaltest.
+**Guiding idea: Scripture alone.** The Bible text comes first. Commentaries (the work of men) stay hidden until you switch them on.
 
-## Herunterladen
+## Download
 
-[**Neueste Version auf GitHub**](https://github.com/Trofline/BibleStudy/releases/latest)
+[**Latest version on GitHub**](https://github.com/Trofline/BibleStudy/releases/latest)
 
-- `BibleStudy-Setup-x.y.z.exe`: Windows-Installer (ohne Administratorrechte, mit Updates)
-- `BibleStudy-Portable-x.y.z.zip`: Windows portabel, alle Daten im Ordner „Data“
-- Linux (`.tar.gz`) und macOS (`.zip`): Anleitung liegt im Paket
+- `BibleStudy-Setup-x.y.z.exe`: Windows installer (no administrator rights, with updates)
+- `BibleStudy-Portable-x.y.z.zip`: Windows portable, all data in the "Data" folder
+- Linux (`.tar.gz`) and macOS (`.zip`): instructions are in the package
 
-## Wo geht es weiter?
+## Where to next?
 
-| Seite | Wofür |
+| Page | What for |
 |---|---|
-| [Schnellstart](Schnellstart) | In fünf Schritten von der Installation zur ersten Wortstudie |
-| [Häufige Fragen](Haeufige-Fragen) | Lizenzen, Daten, Mac und Linux, Sicherheit |
-| [Roadmap](Roadmap) | Was als Nächstes kommt |
-| [Handbuch](https://github.com/Trofline/BibleStudy/blob/main/docs/handbuch/README.md) | Das ausführliche Handbuch mit 18 Kapiteln (auch im Programm unter *Mehr → Dokumentation*) |
-| [Projektseite](https://trofline.github.io/BibleStudy/) | Vorstellung des Programms |
-| [Probleme und Wünsche](https://github.com/Trofline/BibleStudy/issues) | Fehler melden, Ideen vorschlagen |
+| [Quick Start](Quick-Start) | From installation to your first word study in five steps |
+| [FAQ](FAQ) | Licenses, data, Mac and Linux, security |
+| [Roadmap](Roadmap) | What comes next |
+| [Manual](https://github.com/Trofline/BibleStudy/blob/main/docs/handbuch/README.md) | The detailed manual with 18 chapters (German; also in the program under *More → Documentation*) |
+| [Project site](https://trofline.github.io/BibleStudy/) | Introduction to the program |
+| [Issues](https://github.com/Trofline/BibleStudy/issues) | Report bugs, suggest ideas |
 
-## In English
+## Languages
 
-BibleStudy is free, open-source Bible study software for Windows, Linux and macOS. It works offline, needs no account, and contains no Bible texts of its own: translations and data are downloaded from their original sources, each with its license shown. The full manual is German; the program itself speaks English, German, Spanish, French and Russian. See the [README](https://github.com/Trofline/BibleStudy#readme) for the English overview.
+The program speaks English, German, Spanish, French and Russian. The manual is currently German only. BibleStudy contains no Bible texts of its own: translations and data are downloaded from their original sources, each with its license shown.
